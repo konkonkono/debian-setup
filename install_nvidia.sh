@@ -1,8 +1,8 @@
 #!/bin/bash
 
-# =================================================
-# Initial Tools Auto-Install Script for Debian 13 
-# =================================================
+# =================================================================
+# Nvidia Graphic Driver installed Auto-Install Script for Debian 13 
+# =================================================================
 
 set -e
 
@@ -26,10 +26,4 @@ apt install -y linux-headers-$(uname -r) nvidia-driver firmware-misc-nonfree
 echo "========================================================="
 echo " SUCCESS! Installation completed."
 echo " Nvidia Graphic Driver installed."
-echo " Reboot."
 echo "========================================================="
-
-read -n 1 -s -r -p "Press any key to reboot..."
-echo ""
-
-reboot
